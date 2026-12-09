@@ -1,0 +1,626 @@
+{
+  "schema_version": 1,
+  "role": "markets specialist, stage 2 of 3",
+  "research_started_utc": "2026-12-09T22:32:52Z",
+  "snapshot_observed_by_assistant_utc": "2026-12-09T22:34:18Z",
+  "statistics_source": "../specialist-stats.md",
+  "statistics_status": "inherited, not independently rerun; source timestamps and roster anomalies require review",
+  "probability_intervals": "inherited judgement/sensitivity ranges, not statistical confidence intervals",
+  "market_rows": [
+    {
+      "event": 1,
+      "selection": "DET ML",
+      "american_odds": 165,
+      "decimal_odds": 2.65,
+      "implied_probability": 0.37735849056603776,
+      "p": 0.36,
+      "interval": [
+        0.29,
+        0.43
+      ],
+      "ev": -0.04600000000000004,
+      "ev_interval": [
+        -0.23150000000000004,
+        0.13949999999999996
+      ],
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/detroit-red-wings-at-new-jersey-devils-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "complement of inherited stats forecast",
+      "settlement_distribution": {
+        "win": 0.36,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.64
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 1,
+      "selection": "NJD ML",
+      "american_odds": -185,
+      "decimal_odds": 1.5405405405405406,
+      "implied_probability": 0.6491228070175439,
+      "p": 0.64,
+      "interval": [
+        0.57,
+        0.71
+      ],
+      "ev": -0.014054054054054022,
+      "ev_interval": [
+        -0.12189189189189198,
+        0.09378378378378383
+      ],
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/detroit-red-wings-at-new-jersey-devils-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "inherited stats primary forecast",
+      "settlement_distribution": {
+        "win": 0.64,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.36
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 1,
+      "selection": "DET +1.5",
+      "american_odds": -150,
+      "decimal_odds": 1.6666666666666665,
+      "implied_probability": 0.6000000000000001,
+      "p": 0.55,
+      "interval": [
+        0.5,
+        0.6
+      ],
+      "ev": -0.08333333333333337,
+      "ev_interval": [
+        -0.16666666666666674,
+        -1.1102230246251565e-16
+      ],
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/detroit-red-wings-at-new-jersey-devils-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "complement of inherited stats forecast",
+      "settlement_distribution": {
+        "win": 0.55,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.44999999999999996
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 1,
+      "selection": "NJD -1.5",
+      "american_odds": 133,
+      "decimal_odds": 2.33,
+      "implied_probability": 0.4291845493562232,
+      "p": 0.45,
+      "interval": [
+        0.4,
+        0.5
+      ],
+      "ev": 0.04849999999999999,
+      "ev_interval": [
+        -0.06799999999999995,
+        0.16500000000000004
+      ],
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/detroit-red-wings-at-new-jersey-devils-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "inherited stats candidate",
+      "settlement_distribution": {
+        "win": 0.45,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.55
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 1,
+      "selection": "Over 6",
+      "american_odds": 104,
+      "decimal_odds": 2.04,
+      "implied_probability": 0.49019607843137253,
+      "p": null,
+      "interval": null,
+      "ev": null,
+      "ev_interval": null,
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/detroit-red-wings-at-new-jersey-devils-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "not estimated for this exact market",
+      "settlement_distribution": {
+        "win": "not estimated",
+        "halfWin": 0,
+        "push": "not estimated",
+        "halfLoss": 0,
+        "loss": "not estimated"
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 1,
+      "selection": "Under 6",
+      "american_odds": -116,
+      "decimal_odds": 1.8620689655172413,
+      "implied_probability": 0.5370370370370371,
+      "p": null,
+      "interval": null,
+      "ev": null,
+      "ev_interval": null,
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/detroit-red-wings-at-new-jersey-devils-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "not estimated for this exact market",
+      "settlement_distribution": {
+        "win": "not estimated",
+        "halfWin": 0,
+        "push": "not estimated",
+        "halfLoss": 0,
+        "loss": "not estimated"
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 2,
+      "selection": "TOR ML",
+      "american_odds": 163,
+      "decimal_odds": 2.63,
+      "implied_probability": 0.3802281368821293,
+      "p": 0.42,
+      "interval": [
+        0.36,
+        0.48
+      ],
+      "ev": 0.1045999999999998,
+      "ev_interval": [
+        -0.053200000000000025,
+        0.26239999999999997
+      ],
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/toronto-maple-leafs-at-dallas-stars-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "complement of inherited stats forecast",
+      "settlement_distribution": {
+        "win": 0.42,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.5800000000000001
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 2,
+      "selection": "DAL ML",
+      "american_odds": -183,
+      "decimal_odds": 1.5464480874316942,
+      "implied_probability": 0.646643109540636,
+      "p": 0.58,
+      "interval": [
+        0.52,
+        0.64
+      ],
+      "ev": -0.10306010928961751,
+      "ev_interval": [
+        -0.19584699453551901,
+        -0.010273224043715667
+      ],
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/toronto-maple-leafs-at-dallas-stars-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "inherited stats primary forecast",
+      "settlement_distribution": {
+        "win": 0.58,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.42000000000000004
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 2,
+      "selection": "TOR +1.5",
+      "american_odds": -155,
+      "decimal_odds": 1.6451612903225805,
+      "implied_probability": 0.607843137254902,
+      "p": null,
+      "interval": null,
+      "ev": null,
+      "ev_interval": null,
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/toronto-maple-leafs-at-dallas-stars-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "not estimated for this exact market",
+      "settlement_distribution": null,
+      "action": "NO BET"
+    },
+    {
+      "event": 2,
+      "selection": "DAL -1.5",
+      "american_odds": 136,
+      "decimal_odds": 2.3600000000000003,
+      "implied_probability": 0.42372881355932196,
+      "p": null,
+      "interval": null,
+      "ev": null,
+      "ev_interval": null,
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/toronto-maple-leafs-at-dallas-stars-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "not estimated for this exact market",
+      "settlement_distribution": null,
+      "action": "NO BET"
+    },
+    {
+      "event": 2,
+      "selection": "Over 6",
+      "american_odds": -104,
+      "decimal_odds": 1.9615384615384617,
+      "implied_probability": 0.5098039215686274,
+      "p": null,
+      "interval": null,
+      "ev": null,
+      "ev_interval": null,
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/toronto-maple-leafs-at-dallas-stars-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "not estimated for this exact market",
+      "settlement_distribution": {
+        "win": "not estimated",
+        "halfWin": 0,
+        "push": "not estimated",
+        "halfLoss": 0,
+        "loss": "not estimated"
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 2,
+      "selection": "Under 6",
+      "american_odds": -108,
+      "decimal_odds": 1.925925925925926,
+      "implied_probability": 0.5192307692307692,
+      "p": null,
+      "interval": null,
+      "ev": null,
+      "ev_interval": null,
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/toronto-maple-leafs-at-dallas-stars-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "not estimated for this exact market",
+      "settlement_distribution": {
+        "win": "not estimated",
+        "halfWin": 0,
+        "push": "not estimated",
+        "halfLoss": 0,
+        "loss": "not estimated"
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 3,
+      "selection": "SJS ML",
+      "american_odds": 191,
+      "decimal_odds": 2.91,
+      "implied_probability": 0.3436426116838488,
+      "p": 0.4,
+      "interval": [
+        0.33,
+        0.47
+      ],
+      "ev": 0.16400000000000015,
+      "ev_interval": [
+        -0.03969999999999996,
+        0.3676999999999999
+      ],
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/san-jose-sharks-at-los-angeles-kings-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "complement of inherited stats forecast",
+      "settlement_distribution": {
+        "win": 0.4,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.6
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 3,
+      "selection": "LAK ML",
+      "american_odds": -216,
+      "decimal_odds": 1.462962962962963,
+      "implied_probability": 0.6835443037974683,
+      "p": 0.6,
+      "interval": [
+        0.53,
+        0.67
+      ],
+      "ev": -0.12222222222222223,
+      "ev_interval": [
+        -0.2246296296296295,
+        -0.01981481481481473
+      ],
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/san-jose-sharks-at-los-angeles-kings-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "inherited stats primary forecast",
+      "settlement_distribution": {
+        "win": 0.6,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.4
+      },
+      "action": "NO BET"
+    },
+    {
+      "event": 3,
+      "selection": "SJS +1.5",
+      "american_odds": -128,
+      "decimal_odds": 1.78125,
+      "implied_probability": 0.5614035087719298,
+      "p": null,
+      "interval": null,
+      "ev": null,
+      "ev_interval": null,
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/san-jose-sharks-at-los-angeles-kings-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "not estimated for this exact market",
+      "settlement_distribution": null,
+      "action": "NO BET"
+    },
+    {
+      "event": 3,
+      "selection": "LAK -1.5",
+      "american_odds": 113,
+      "decimal_odds": 2.13,
+      "implied_probability": 0.4694835680751174,
+      "p": null,
+      "interval": null,
+      "ev": null,
+      "ev_interval": null,
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/san-jose-sharks-at-los-angeles-kings-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "not estimated for this exact market",
+      "settlement_distribution": null,
+      "action": "NO BET"
+    },
+    {
+      "event": 3,
+      "selection": "Over 6.5",
+      "american_odds": 101,
+      "decimal_odds": 2.01,
+      "implied_probability": 0.49751243781094534,
+      "p": null,
+      "interval": null,
+      "ev": null,
+      "ev_interval": null,
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/san-jose-sharks-at-los-angeles-kings-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "not estimated for this exact market",
+      "settlement_distribution": null,
+      "action": "NO BET"
+    },
+    {
+      "event": 3,
+      "selection": "Under 6.5",
+      "american_odds": -113,
+      "decimal_odds": 1.8849557522123894,
+      "implied_probability": 0.5305164319248826,
+      "p": null,
+      "interval": null,
+      "ev": null,
+      "ev_interval": null,
+      "book": "Pinnacle",
+      "quote_time_utc": "2026-12-09T22:00:00Z",
+      "quote_url": "https://cypherodds.com/game/san-jose-sharks-at-los-angeles-kings-2026-12-09",
+      "period": "full game including overtime/shootout, inferred from board label plus house rules",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "not estimated for this exact market",
+      "settlement_distribution": null,
+      "action": "NO BET"
+    }
+  ],
+  "paired_supplementary_market": [
+    {
+      "event": 1,
+      "selection": "Over 5.5",
+      "american_odds": -130,
+      "decimal_odds": 1.7692307692307692,
+      "implied_probability": 0.5652173913043479,
+      "p": 0.56,
+      "interval": [
+        0.5,
+        0.63
+      ],
+      "ev": -0.009230769230769154,
+      "ev_interval": [
+        -0.11538461538461542,
+        0.11461538461538456
+      ],
+      "book": "DraftKings (NJ), relayed via Action Network on Cypher Odds",
+      "quote_time_utc": "2026-12-09T22:20:00Z",
+      "quote_url": "https://cypherodds.com/game/detroit-red-wings-at-new-jersey-devils-2026-12-09",
+      "period": "full game including overtime/shootout; underlying ticket header not inspected",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "inherited stats alternative forecast",
+      "action": "NO BET"
+    },
+    {
+      "event": 1,
+      "selection": "Under 5.5",
+      "american_odds": 110,
+      "decimal_odds": 2.1,
+      "implied_probability": 0.47619047619047616,
+      "p": 0.44,
+      "interval": [
+        0.37,
+        0.5
+      ],
+      "ev": -0.07599999999999996,
+      "ev_interval": [
+        -0.22299999999999998,
+        0.050000000000000044
+      ],
+      "book": "DraftKings (NJ), relayed via Action Network on Cypher Odds",
+      "quote_time_utc": "2026-12-09T22:20:00Z",
+      "quote_url": "https://cypherodds.com/game/detroit-red-wings-at-new-jersey-devils-2026-12-09",
+      "period": "full game including overtime/shootout; underlying ticket header not inspected",
+      "price_status": "observed on secondary source; direct executable price not observed",
+      "probability_basis": "complement of inherited stats alternative forecast",
+      "action": "NO BET"
+    }
+  ],
+  "forecasts": [
+    {
+      "event": 1,
+      "rank": 1,
+      "start_utc": "2026-12-10T00:00:00Z",
+      "espn_event_id": "401892891",
+      "primary": "NJD ML",
+      "p": 0.64,
+      "interval": [
+        0.57,
+        0.71
+      ],
+      "decimal_odds": 1.5405405405405406,
+      "ev": -0.014054054054054022,
+      "alternative": "Over 5.5",
+      "alternative_p": 0.56,
+      "alternative_interval": [
+        0.5,
+        0.63
+      ],
+      "alternative_decimal_odds": 1.7692307692307692,
+      "alternative_ev": -0.009230769230769154,
+      "primary_book": "Pinnacle",
+      "primary_quote_time_utc": "2026-12-09T22:00:00Z",
+      "primary_quote_url": "https://cypherodds.com/game/detroit-red-wings-at-new-jersey-devils-2026-12-09",
+      "alternative_book": "DraftKings (NJ), via Action Network",
+      "alternative_quote_time_utc": "2026-12-09T22:20:00Z",
+      "alternative_quote_url": "https://cypherodds.com/game/detroit-red-wings-at-new-jersey-devils-2026-12-09",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "tier": "NO BET",
+      "event_verdict": "NO BET"
+    },
+    {
+      "event": 2,
+      "rank": 3,
+      "start_utc": "2026-12-10T00:30:00Z",
+      "espn_event_id": "401892892",
+      "primary": "DAL ML",
+      "p": 0.58,
+      "interval": [
+        0.52,
+        0.64
+      ],
+      "decimal_odds": 1.5464480874316942,
+      "ev": -0.10306010928961751,
+      "alternative": "Under 6.5",
+      "alternative_p": 0.6,
+      "alternative_interval": [
+        0.54,
+        0.64
+      ],
+      "alternative_decimal_odds": "not observed",
+      "alternative_ev": "not calculated",
+      "primary_book": "Pinnacle",
+      "primary_quote_time_utc": "2026-12-09T22:00:00Z",
+      "primary_quote_url": "https://cypherodds.com/game/toronto-maple-leafs-at-dallas-stars-2026-12-09",
+      "alternative_book": "not observed",
+      "alternative_quote_time_utc": "not observed",
+      "alternative_quote_url": "not observed",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "tier": "NO BET",
+      "event_verdict": "NO BET"
+    },
+    {
+      "event": 3,
+      "rank": 2,
+      "start_utc": "2026-12-10T02:30:00Z",
+      "espn_event_id": "401892893",
+      "primary": "LAK ML",
+      "p": 0.6,
+      "interval": [
+        0.53,
+        0.67
+      ],
+      "decimal_odds": 1.462962962962963,
+      "ev": -0.12222222222222223,
+      "alternative": "Over 5.5",
+      "alternative_p": 0.57,
+      "alternative_interval": [
+        0.51,
+        0.64
+      ],
+      "alternative_decimal_odds": "not observed",
+      "alternative_ev": "not calculated",
+      "primary_book": "Pinnacle",
+      "primary_quote_time_utc": "2026-12-09T22:00:00Z",
+      "primary_quote_url": "https://cypherodds.com/game/san-jose-sharks-at-los-angeles-kings-2026-12-09",
+      "alternative_book": "not observed",
+      "alternative_quote_time_utc": "not observed",
+      "alternative_quote_url": "not observed",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "tier": "NO BET",
+      "event_verdict": "NO BET"
+    }
+  ],
+  "settlement_rules_url": "https://www.pinnacle.com/en/future/betting-rules",
+  "draftkings_rules_source": "https://sportsbook.draftkings.com/es/help/sport-rules/hockey",
+  "ev_status": "conditional arithmetic on inherited p and secondary displayed prices; not validated executable value",
+  "fallback_policy": "one odds fallback source, Cypher Odds; primary ESPN blocked and DraftKings board unobserved",
+  "final_reviewer_ran": false
+}
